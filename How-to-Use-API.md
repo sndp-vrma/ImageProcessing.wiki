@@ -1,6 +1,6 @@
-# Make curl request to the server the given API URLs with the request data, and server will return response.
+Make curl request to the server the given API URLs with the request data, and server will return response.
 
-*POST image
+#POST image
 
 ```
 curl -i -X POST -d '{"image":"base64ImageString"}'
@@ -16,7 +16,7 @@ Content-Type: text/html; charset=UTF-8
 ```
 
 
-*Crop image
+#Crop image
 
 ```
 curl -i -X PUT -d '{"xCordinate": 0,"yCordinate": 0,"size": 12,"width": 15, "height": 15 }'
@@ -31,7 +31,7 @@ Content-Type: text/html; charset=UTF-8
 {"status":"OK","data":{"name":"my-image","createdBy":"owner","createdAT":1977,"id":"234"}}
 ```
 
-*Delete image
+#Delete image
 ```
 curl -i -X DELETE http://localhost/my-rest-api/api/image/234
 
