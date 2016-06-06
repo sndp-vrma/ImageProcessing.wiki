@@ -1,4 +1,4 @@
-## Make curl request to the server the given API URLs with the request data, and server will return response.
+# Make curl request to the server the given API URLs with the request data, and server will return response.
 
 *POST image
 
